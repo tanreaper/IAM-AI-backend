@@ -1,0 +1,33 @@
+# API Framework
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# LLM & AI
+langchain==0.1.0
+langchain-community==0.0.10
+chromadb==0.4.22
+ollama==0.1.6
+
+# Database
+sqlalchemy==2.0.25
+
+# Utilities
+python-dotenv==1.0.0
+faker==22.0.0
+httpx==0.26.0
+click==8.1.7
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+
+# Development
+black==24.1.0
+isort==5.13.2
+mypy==1.8.0
+
+# Notebook support
+jupyter==1.0.0
+ipykernel==6.28.0
